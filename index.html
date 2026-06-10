@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS AI — Intelligence Redefined</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── LOADER ─────────────────────────────────────────────────────────── -->
+  <div id="loader">
+    <div class="loader-logo">NEXUS AI</div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+
+  <!-- ── CUSTOM CURSOR ──────────────────────────────────────────────────── -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ── NOISE OVERLAY ──────────────────────────────────────────────────── -->
+  <div class="noise"></div>
+
+  <!-- ── PARTICLE CANVAS ────────────────────────────────────────────────── -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ── NAVIGATION ─────────────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#">NEXUS</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it Works</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact" class="nav-cta">Get Started</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO SECTION ───────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="hero-badge">✦ Now Powered by Quantum Neural Networks</div>
+
+    <h1 class="hero-title">
+      The Future of<br>
+      <span class="gradient-word">Intelligence</span><br>
+      <span class="outline-word">Is Here</span>
+    </h1>
+
+    <p class="hero-sub">
+      NEXUS AI transforms how businesses operate — with real-time reasoning,
+      adaptive intelligence, and zero latency. Built for the demands of tomorrow.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Start for Free →</a>
+      <a href="#how" class="btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+        Watch Demo
+      </a>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ── STATS ROW ───────────────────────────────────────────────────────── -->
+  <div class="stats-row">
+    <div class="stat-item fade-in">
+      <div class="stat-number" data-target="99.9">0</div>
+      <div class="stat-label">% Uptime SLA</div>
+    </div>
+    <div class="stat-item fade-in fade-in-delay-1">
+      <div class="stat-number" data-target="2.4">0</div>
+      <div class="stat-label">ms Avg Response</div>
+    </div>
+    <div class="stat-item fade-in fade-in-delay-2">
+      <div class="stat-number" data-target="150">0</div>
+      <div class="stat-label">K+ Active Users</div>
+    </div>
+    <div class="stat-item fade-in fade-in-delay-3">
+      <div class="stat-number" data-target="98">0</div>
+      <div class="stat-label">% Accuracy Rate</div>
+    </div>
+  </div>
+
+  <!-- ── FEATURES SECTION ───────────────────────────────────────────────── -->
+  <section id="features">
+    <div class="fade-in">
+      <div class="section-tag">✦ Capabilities</div>
+      <h2 class="section-title">Everything you need.<br>Nothing you don't.</h2>
+      <p class="section-sub">
+        Purpose-built AI infrastructure that scales with your ambition —
+        from startup to enterprise.
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <!-- Large card -->
+      <div class="feature-card large fade-in">
+        <div class="card-icon icon-blue">⚡</div>
+        <div class="card-title">Quantum-Speed Inference</div>
+        <div class="card-body">
+          Process millions of requests per second with our proprietary neural engine.
+          Zero cold starts. Always-on intelligence that responds before the question
+          finishes forming.
+        </div>
+        <div class="card-tag">→ Explore Engine</div>
+        <div class="feature-visual">
+          <div class="mini-chart">
+            <div class="mini-bar" style="height:30%;animation-delay:0s"></div>
+            <div class="mini-bar" style="height:60%;animation-delay:0.1s"></div>
+            <div class="mini-bar" style="height:45%;animation-delay:0.2s"></div>
+            <div class="mini-bar" style="height:80%;animation-delay:0.3s"></div>
+            <div class="mini-bar" style="height:55%;animation-delay:0.4s"></div>
+            <div class="mini-bar" style="height:90%;animation-delay:0.5s"></div>
+            <div class="mini-bar" style="height:70%;animation-delay:0.6s"></div>
+            <div class="mini-bar" style="height:100%;animation-delay:0.7s"></div>
+            <div class="mini-bar" style="height:75%;animation-delay:0.8s"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="card-icon icon-purple">🧠</div>
+        <div class="card-title">Adaptive Learning</div>
+        <div class="card-body">
+          Systems that evolve with every interaction, learning your domain,
+          language, and goals — autonomously.
+        </div>
+        <div class="card-tag">→ Learn More</div>
+      </div>
+
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="card-icon icon-cyan">🔐</div>
+        <div class="card-title">Zero-Trust Security</div>
+        <div class="card-body">
+          Military-grade encryption at every layer. Your data never leaves your
+          control. SOC 2 Type II certified.
+        </div>
+        <div class="card-tag">→ Security Docs</div>
+      </div>
+
+      <div class="feature-card fade-in fade-in-delay-2">
+        <div class="card-icon icon-blue">🌐</div>
+        <div class="card-title">Global Edge Network</div>
+        <div class="card-body">
+          48 PoPs across 6 continents. Sub-5ms latency from anywhere on Earth.
+          Built for global scale from day one.
+        </div>
+        <div class="card-tag">→ View Network</div>
+      </div>
+
+      <div class="feature-card fade-in fade-in-delay-2">
+        <div class="card-icon icon-purple">🔌</div>
+        <div class="card-title">Universal API</div>
+        <div class="card-body">
+          REST and GraphQL with full SDK support in 12 languages.
+          Integrate in minutes, not weeks.
+        </div>
+        <div class="card-tag">→ API Reference</div>
+      </div>
+
+      <div class="feature-card fade-in fade-in-delay-3">
+        <div class="card-icon icon-cyan">📊</div>
+        <div class="card-title">Real-time Analytics</div>
+        <div class="card-body">
+          Live dashboards, anomaly detection, and predictive insights — powered
+          by the same AI you're building on.
+        </div>
+        <div class="card-tag">→ View Demo</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ───────────────────────────────────────────────────── -->
+  <section id="how">
+    <div class="how-inner">
+      <div class="fade-in" style="text-align:center">
+        <div class="section-tag">✦ Process</div>
+        <h2 class="section-title">Up and running<br>in four steps</h2>
+      </div>
+
+      <div class="how-steps">
+        <div class="step-card fade-in">
+          <div class="step-num">01</div>
+          <div class="step-title">Connect Your Stack</div>
+          <div class="step-desc">
+            One API key. Plug into any infrastructure in minutes with our
+            universal connector library.
+          </div>
+        </div>
+        <div class="step-card fade-in fade-in-delay-1">
+          <div class="step-num">02</div>
+          <div class="step-title">Define Your Model</div>
+          <div class="step-desc">
+            Train or fine-tune on your domain data. No ML expertise required —
+            just your knowledge.
+          </div>
+        </div>
+        <div class="step-card fade-in fade-in-delay-2">
+          <div class="step-num">03</div>
+          <div class="step-title">Deploy Instantly</div>
+          <div class="step-desc">
+            Push to production with zero downtime. Our infra handles scaling
+            automatically as demand grows.
+          </div>
+        </div>
+        <div class="step-card fade-in fade-in-delay-3">
+          <div class="step-num">04</div>
+          <div class="step-title">Monitor & Optimize</div>
+          <div class="step-desc">
+            Live dashboards show performance, usage, and ROI. Continuous
+            improvement on autopilot.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ───────────────────────────────────────────────────── -->
+  <section id="testimonials">
+    <div class="fade-in">
+      <div class="section-tag">✦ Testimonials</div>
+      <h2 class="section-title">Trusted by builders<br>who ship fast</h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">
+          NEXUS cut our inference costs by 70% while tripling throughput.
+          It's the only AI infrastructure that actually delivered on its promises.
+          Our engineers went from skeptics to evangelists overnight.
+        </div>
+        <div class="testi-author">
+          <div class="author-avatar av-blue">AK</div>
+          <div>
+            <div class="author-name">Anika Kapoor</div>
+            <div class="author-role">CTO, Meridian Labs</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card fade-in fade-in-delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">
+          We went from prototype to 50,000 daily users in 6 weeks. The API is
+          the cleanest I've worked with in 15 years of engineering. NEXUS
+          genuinely feels like a force multiplier for every team.
+        </div>
+        <div class="testi-author">
+          <div class="author-avatar av-purple">JR</div>
+          <div>
+            <div class="author-name">James Rivera</div>
+            <div class="author-role">Founder, Pulse.ai</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card fade-in fade-in-delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">
+          Security compliance that used to take quarters now takes days.
+          The zero-trust architecture gave our enterprise clients the confidence
+          they needed to move from pilot to full deployment.
+        </div>
+        <div class="testi-author">
+          <div class="author-avatar av-cyan">SW</div>
+          <div>
+            <div class="author-name">Sofia Wren</div>
+            <div class="author-role">VP Engineering, Axiom Corp</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT SECTION ────────────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="fade-in">
+        <div class="section-tag">✦ Get In Touch</div>
+        <h2 class="section-title">Ready to build<br>the future?</h2>
+        <p class="section-sub" style="margin:0 auto;text-align:center">
+          Start with a free trial or talk to our team about custom enterprise
+          deployments. No credit card required.
+        </p>
+      </div>
+
+      <form class="contact-form fade-in" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input type="text" class="form-input" placeholder="Alex" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input type="text" class="form-input" placeholder="Morgan" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Work Email</label>
+          <input type="email" class="form-input" placeholder="alex@company.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Company Size</label>
+          <select class="form-select">
+            <option value="">Select your team size</option>
+            <option>1–10 (Startup)</option>
+            <option>11–50 (Scale-up)</option>
+            <option>51–200 (Growth)</option>
+            <option>200+ (Enterprise)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">What are you building?</label>
+          <textarea class="form-textarea" placeholder="Tell us about your use case and what you're hoping to accomplish with NEXUS AI..."></textarea>
+        </div>
+
+        <button type="submit" class="form-submit" id="submitBtn">
+          Launch Your Free Trial →
+        </button>
+
+        <div class="success-msg" id="successMsg">
+          🚀 You're in! We'll reach out within 24 hours to get you started. Welcome to NEXUS.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-logo">NEXUS</div>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Docs</a>
+      <a href="#">Status</a>
+    </div>
+    <div class="footer-copy">© 2026 Nexus AI Technologies. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
